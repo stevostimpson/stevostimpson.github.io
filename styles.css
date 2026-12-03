@@ -1,0 +1,25 @@
+body{
+  padding: 25px;
+
+  #section {
+    background-color: rgb(242, 204, 144);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 16px
+  }
+
+  img{
+    width: 500px;
+  }
+}
+.title {
+	color: #5C6AC4;
+}
+
+
+
+.service {
+  color: chocolate;
+  font-size: 14px 
+}
